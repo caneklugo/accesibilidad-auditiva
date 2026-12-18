@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ziva · Asistente de Accesibilidad Auditiva</title>
+  <title>Asistente de Accesibilidad Auditiva</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   <style>
     :root {
-      /* Paleta oficial Ziva */
+      /* Paleta oficial */
       --sky-blue: #A7CADF;
       --blue-jeans: #325978;
       --dark-blue: #0D243B;
@@ -1338,8 +1338,8 @@
       <!-- ================= 1. INICIO ================= -->
       <section class="tab-view active" id="tab-inicio">
         <div class="brand-row">
-          <div class="brand-lockup">
-            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <div class="brand-lockup" role="img" aria-label="Asistente de Accesibilidad Auditiva">
+            <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
               <path d="M12 28C9.5 25 8 21.5 8 17.5C8 11 13 6 19.5 6C25.5 6 30 10.5 30 16.5C30 20 28.5 22.5 26 24.5" stroke="#A7CADF" stroke-width="3.2" stroke-linecap="round"/>
               <path d="M13 31.5C14.5 33.5 17 34.5 19.5 33.5" stroke="#A7CADF" stroke-width="3.2" stroke-linecap="round"/>
               <path d="M14.5 16.5C14.5 13 17 11 19.5 11C22.2 11 24 12.8 24 15.2C24 17.5 21.5 18.5 20.5 20.5" stroke="#325978" stroke-width="3" stroke-linecap="round"/>
@@ -1350,7 +1350,6 @@
               <circle cx="32.5" cy="29.5" r="1" fill="#325978"/>
               <path d="M29 6.5L32 3.5M32.5 10L36.5 8.5M33.5 14L37.5 14.5" stroke="#730F1A" stroke-width="2.4" stroke-linecap="round"/>
             </svg>
-            <span class="brand-name">Ziva</span>
           </div>
           <button type="button" class="icon-btn" aria-label="Ir a perfil" onclick="switchTab('perfil')">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/></svg>
@@ -1478,7 +1477,7 @@
             <h1 class="screen-title">Dudas y Definiciones</h1>
           </div>
         </div>
-        <p class="chat-subtitle">Pregunta a Ziva y recibe explicaciones claras al instante sobre refranes, modismos o palabras.</p>
+        <p class="chat-subtitle">Pregunta tus dudas y recibe explicaciones claras al instante sobre refranes, modismos o palabras.</p>
 
         <div class="quick-topics">
           <button type="button" class="topic-chip" onclick="askPreset('¿Qué significa dar el avión?')">Dar el avión</button>
@@ -1519,7 +1518,7 @@
 
         <div class="plan-card">
           <div style="font-size: 14px; font-weight: 600;">Tu plan</div>
-          <div style="font-size: 15px; font-weight: 600;" id="planCurrentTitle">✓ Ziva Free</div>
+          <div style="font-size: 15px; font-weight: 600;" id="planCurrentTitle">✓ Plan Free</div>
           <ul class="plan-list" id="planBenefitsList">
             <li>✓ Alertas críticas ilimitadas (siempre activas)</li>
             <li>✓ Detección de tu nombre</li>
@@ -1530,7 +1529,7 @@
         </div>
 
         <div class="premium-card">
-          <div style="font-size: 16px; font-weight: 600;">👑 Ziva Premium</div>
+          <div style="font-size: 16px; font-weight: 600;">👑 Plan Premium</div>
           <p>Historial completo de alertas, carpetas y búsqueda en transcripciones, perfiles ilimitados y selección de alertas.</p>
           <button type="button" class="btn-light" id="togglePremiumBtn" onclick="togglePremium()">Mejorar a Premium (Demo)</button>
         </div>
@@ -1746,7 +1745,7 @@
         { id: 't2', folderId: null, title: 'Clase de Economía (demo)', createdAt: daysAgoAt(0, 8, 15), duration: '04:20', text: 'Daniela, ¿puedes compartir tu conclusión? Recuerden que para el viernes deben entregar el resumen en la plataforma.' },
         { id: 't3', folderId: 'clases', title: 'Contabilidad · Balance general', createdAt: daysAgoAt(1, 11, 0), duration: '08:15', text: 'El balance general muestra los activos, los pasivos y el capital en una fecha determinada. Revisemos el ejemplo del pizarrón.' },
         { id: 't4', folderId: 'reuniones', title: 'Equipo Enactus · Pitch', createdAt: daysAgoAt(3, 16, 0), duration: '21:05', text: 'Quedamos en ensayar el pitch el jueves. Daniela se encarga de la parte de impacto social y Luis de la de costos.' },
-        { id: 't5', folderId: 'proyectos', title: 'Diseño prototipo Ziva', createdAt: daysAgoAt(5, 18, 20), duration: '05:50', text: 'Ajustes pendientes del prototipo: contraste en los botones, tamaño de letra y pruebas con personas usuarias.' },
+        { id: 't5', folderId: 'proyectos', title: 'Diseño de prototipo', createdAt: daysAgoAt(5, 18, 20), duration: '05:50', text: 'Ajustes pendientes del prototipo: contraste en los botones, tamaño de letra y pruebas con personas usuarias.' },
         { id: 't6', folderId: 'personales', title: 'Cita médica', createdAt: daysAgoAt(12, 10, 10), duration: '03:30', text: 'La doctora indicó que debo volver en dos semanas para una revisión. Anotar la fecha en el calendario.' }
       ],
       live: { running: false, shown: 0, fontSize: 16, mode: 'clase', timer: null },
@@ -1928,7 +1927,7 @@
     function selectProfile(name) {
       const p = PROFILES.find(x => x.name === name);
       if (!state.isPremium && p && !p.free) {
-        showToast('Este perfil requiere Ziva Premium (actívalo en Perfil)');
+        showToast('Este perfil requiere Plan Premium (actívalo en Perfil)');
         return;
       }
       state.profile = name;
@@ -2260,7 +2259,7 @@
 
     function replyDoubt(q) {
       const low = q.toLowerCase();
-      let ans = 'En esta versión demo respondo con ejemplos guardados. En la app final Ziva usará IA para explicarte cualquier frase o palabra en lenguaje claro.';
+      let ans = 'En esta versión demo respondo con ejemplos guardados. En la app final la IA te explicará cualquier frase o palabra en lenguaje claro.';
       for (const k of Object.keys(DOUBT_DICT)) {
         if (low.includes(k)) { ans = DOUBT_DICT[k]; break; }
       }
@@ -2299,7 +2298,7 @@
 
     function renderProfile() {
       document.getElementById('profilePlanBadge').textContent = state.isPremium ? 'Plan Premium' : 'Plan Free';
-      document.getElementById('planCurrentTitle').textContent = state.isPremium ? '✓ Ziva Premium (Demo)' : '✓ Ziva Free';
+      document.getElementById('planCurrentTitle').textContent = state.isPremium ? '✓ Plan Premium (Demo)' : '✓ Plan Free';
       document.getElementById('togglePremiumBtn').textContent = state.isPremium ? 'Volver a Plan Free (Demo)' : 'Mejorar a Premium (Demo)';
       document.getElementById('planBenefitsList').innerHTML = state.isPremium
         ? '<li>✓ Historial completo de alertas</li><li>✓ Carpetas y búsqueda en transcripciones</li><li>✓ Perfiles ilimitados por lugar</li><li>✓ Selección personalizada de alertas</li>'
